@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: "CubeIT",
   other: {
-    "business-profile-verification": "ajd6vbkfUn0bneykQcDKm9kMeN0TG0DW86hO7tR32Xw",
+    "business-profile-verification": "mMYJ3j9Q781tFo9Snf0BfiC46QMKRDb6ndD8FkcuMgM",
   },
   title: {
     default: "CubeIT | Website Development, Custom Software & AI in Pakistan",
