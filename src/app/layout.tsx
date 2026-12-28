@@ -19,6 +19,9 @@ const nunitoSans = Nunito_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: "CubeIT",
+  other: {
+    "business-profile-verification": "ajd6vbkfUn0bneykQcDKm9kMeN0TG0DW86hO7tR32Xw",
+  },
   title: {
     default: "CubeIT | Website Development, Custom Software & AI in Pakistan",
     template: "%s | CubeIT",
